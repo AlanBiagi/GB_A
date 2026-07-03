@@ -1,0 +1,64 @@
+*{margin: 0;padding: 0;
+background-color: black;
+}
+#janela {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+width: 100ch;
+height: 50ch;
+background-color: white;
+border: 2px solid red;
+border-radius: 10px;}
+
+#quest {position: relative;
+    background-color: transparent;
+    width: 20px;
+    top: 20px;}
+
+h1 {color: red;
+    position: relative;
+    background-color: transparent;
+    left: 7ch;
+    font-size: 60px;
+}
+h2 {color: red;
+    position: relative;
+    background-color: transparent;
+    left: 15ch;
+    font-size: 35px;
+}
+
+#res {position: relative;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+    padding-top: 30px;
+    left: 40ch;
+    width: 20px;}
+
+    #res button {
+        color: red;
+        padding: 12px 30px;
+        border-radius: 10px;
+        background-color: transparent;
+        border: 2px solid pink;
+        cursor: pointer;
+        transition: all 0.3s ;
+    }
+    #res button:hover {
+        background-color: red;
+        color: white;
+    }
+    
+    #aceito {position: relative;
+top: 40px;
+left: 20px;}
+
+#recuso {position: relative;
+top: 40px;
+left: 100px;
+}
